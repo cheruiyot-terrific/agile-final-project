@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="title desc">
+<title id="title">Sprint burndown: simulated execution checkpoints</title>
+<desc id="desc">Four stories totaling ten points were planned; the first three-point story and second two-point story were moved to Done. Five points remain, including three in progress and two in sprint backlog. This was a same-day simulation and the checkpoints are not calendar-day measurements.</desc>
+<rect width="1120" height="590" fill="#ffffff"/>
+<text x="55" y="49" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172B4D">Sprint burndown</text>
+<text x="55" y="80" font-family="Arial,sans-serif" font-size="16" fill="#526078">Final Project | E-commerce product catalog | Sprint: Dec 22, 2026 to Jan 4, 2027</text>
+<g font-family="Arial,sans-serif">
+<rect x="55" y="105" width="315" height="68" rx="8" fill="#eff6ff"/><text x="72" y="131" fill="#385271" font-size="14">Planned story points</text><text x="72" y="158" fill="#163b6d" font-size="26" font-weight="700">10</text>
+<rect x="390" y="105" width="315" height="68" rx="8" fill="#ecfdf5"/><text x="407" y="131" fill="#356555" font-size="14">Completed story points</text><text x="407" y="158" fill="#126544" font-size="26" font-weight="700">5</text>
+<rect x="725" y="105" width="340" height="68" rx="8" fill="#fff4e5"/><text x="742" y="131" fill="#805b27" font-size="14">Remaining story points</text><text x="742" y="158" fill="#965a00" font-size="26" font-weight="700">5</text>
+<text transform="translate(40 350) rotate(-90)" text-anchor="middle" font-size="14" font-weight="600" fill="#42526e">Story points remaining</text>
+<line x1="100" y1="450" x2="1050" y2="450" stroke="#d7e0ea" stroke-width="1"/><text x="86" y="455" text-anchor="end" font-size="13" fill="#526078">0</text><line x1="100" y1="402" x2="1050" y2="402" stroke="#d7e0ea" stroke-width="1"/><text x="86" y="407" text-anchor="end" font-size="13" fill="#526078">2</text><line x1="100" y1="354" x2="1050" y2="354" stroke="#d7e0ea" stroke-width="1"/><text x="86" y="359" text-anchor="end" font-size="13" fill="#526078">4</text><line x1="100" y1="306" x2="1050" y2="306" stroke="#d7e0ea" stroke-width="1"/><text x="86" y="311" text-anchor="end" font-size="13" fill="#526078">6</text><line x1="100" y1="258" x2="1050" y2="258" stroke="#d7e0ea" stroke-width="1"/><text x="86" y="263" text-anchor="end" font-size="13" fill="#526078">8</text><line x1="100" y1="210" x2="1050" y2="210" stroke="#d7e0ea" stroke-width="1"/><text x="86" y="215" text-anchor="end" font-size="13" fill="#526078">10</text>
+<line x1="100" y1="210" x2="100" y2="450" stroke="#798ba4"/><line x1="100" y1="450" x2="1050" y2="450" stroke="#798ba4"/>
+<path d="M 140 210 L 1010 450" fill="none" stroke="#8593a6" stroke-width="2.5" stroke-dasharray="9 7"/>
+<path d="M 140 210 L 575 282 L 1010 330" fill="none" stroke="#1269b4" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="140" cy="210" r="6" fill="#1269b4" stroke="white" stroke-width="2"/><text x="140" y="197" text-anchor="middle" font-size="17" font-weight="700" fill="#1269b4">10</text><circle cx="575" cy="282" r="6" fill="#1269b4" stroke="white" stroke-width="2"/><text x="575" y="269" text-anchor="middle" font-size="17" font-weight="700" fill="#1269b4">7</text><circle cx="1010" cy="330" r="6" fill="#1269b4" stroke="white" stroke-width="2"/><text x="1010" y="317" text-anchor="middle" font-size="17" font-weight="700" fill="#1269b4">5</text>
+<text x="140" y="476" text-anchor="middle" font-size="14" fill="#42526e">Sprint start</text>
+<text x="575" y="476" text-anchor="middle" font-size="14" fill="#42526e">Create product done</text>
+<text x="1010" y="476" text-anchor="middle" font-size="14" fill="#42526e">Retrieve product done</text>
+<line x1="340" y1="514" x2="380" y2="514" stroke="#1269b4" stroke-width="4"/><text x="390" y="519" font-size="14" fill="#42526e">Actual mock checkpoints</text>
+<line x1="630" y1="514" x2="670" y2="514" stroke="#8593a6" stroke-width="2.5" stroke-dasharray="9 7"/><text x="680" y="519" font-size="14" fill="#42526e">Illustrative ideal to zero</text>
+<text x="55" y="555" font-size="14" fill="#526078">Same-day simulated sprint, not daily historical observations. Remaining: update (3) and delete (2).</text>
+</g></svg>
